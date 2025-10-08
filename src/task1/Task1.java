@@ -15,7 +15,6 @@ import javafx.scene.control.RadioButton;
 import javafx.scene.control.ToggleGroup;
 import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
-import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 /**
@@ -98,7 +97,7 @@ public class Task1 extends Application {
         });
         
         
-        Scene s = new Scene(gp, 500,600);
+        Scene s = new Scene(gp, 500,300);
         
         stage.setScene(s);
         stage.show();
